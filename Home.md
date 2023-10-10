@@ -12,5 +12,3 @@ The Vulture from the 2019 Biome Vote since the Frog from the Swamp ended up bein
 The Icologer from the 2020 Mob Vote Since I've already added the Moobloom.
 The Glare and the Copper Golem from the 2021 Mob Vote.
 And lastly the Rascal and the Tuff Golem from the 2022 Mob Vote
-
-[My Youtube](https://www.youtube.com/channel/UCq4o7AYXGrGmD6u6t6Fxx_A) [My Gaming TikTok](https://www.tiktok.com/@joshxd077) [My Geography TikTok](https://www.tiktok.com/@joshxd06)
