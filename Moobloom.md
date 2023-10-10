@@ -1,0 +1,3 @@
+The Moobloom is a mob originating in Minecraft's discontinued mobile game called Minecraft Earth, they were later used in the 2020 Mob Vote and came dead last. Similar to a Mooshroom, they have flowers on their back, in particular, they have the new Buttercup flower.
+![image](https://github.com/JoshXD07/Runner-Ups/assets/105589549/a8f8fb44-cf2f-4694-9486-8203aba30321)
+These friendly mobs can be found in the Flower Forest biome in groups of 3-8. When you shear them, you get the 4 Buttercup flowers that are on their head and back. After shearing a Moobloom, it will turn into a normal cow. There is no other way to gain the buttercup flower other than shearing a Moobloom.
